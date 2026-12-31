@@ -1,0 +1,31 @@
+[Unit]
+Description=SamadhanAI FastAPI Backend (Uvicorn single worker for SQLite + ChromaDB)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=samadhan
+Group=samadhan
+WorkingDirectory=/opt/samadhan/app/backend
+EnvironmentFile=/opt/samadhan/app/backend/.env
+Environment=DISABLE_EMBEDDED_SCHEDULER=true
+Environment=WEB_CONCURRENCY=1
+ExecStart=/opt/samadhan/app/backend/.venv/bin/uvicorn main:app --host 127.0.0.1 --port 8000 --workers 1 --proxy-headers --forwarded-allow-ips=127.0.0.1
+Restart=always
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+# Basic filesystem & privilege hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/opt/samadhan/app/backend
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=samadhan-backend
+
+[Install]
+WantedBy=multi-user.target

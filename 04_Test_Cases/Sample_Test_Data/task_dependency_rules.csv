@@ -1,0 +1,5 @@
+category_id,depends_on_category_id,reason
+C001,C003,Road repair must wait until water pipeline leakage is fixed
+C001,C008,Road repair must wait until blocked drainage is cleared
+C002,C003,Footpath repair must wait until water pipeline leakage is fixed
+C002,C008,Footpath repair must wait until blocked drainage is cleared

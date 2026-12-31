@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily 02:30 UTC Backup of SamadhanAI Data to Private S3 Bucket
+
+[Timer]
+OnCalendar=*-*-* 02:30:00 UTC
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

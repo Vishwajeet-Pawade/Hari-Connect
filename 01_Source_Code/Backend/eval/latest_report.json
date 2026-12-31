@@ -1,0 +1,1474 @@
+{
+  "generated_at": "2026-12-29T15:45:33.871508",
+  "total_scenarios_per_mode": 200,
+  "modes": {
+    "gemini_off": {
+      "mode": "gemini_off",
+      "total_scenarios": 200,
+      "passed": 200,
+      "failed": 0,
+      "http_500_errors": 0,
+      "latency_ms": {
+        "min": 0.01,
+        "p50": 118.29,
+        "p95": 194.94,
+        "p99": 318.42,
+        "max": 545.09
+      },
+      "metrics": {
+        "category_accuracy": 98.33,
+        "category_counts": "59/60",
+        "language_accuracy": 96.92,
+        "language_counts": "63/65",
+        "spam_precision": 100.0,
+        "spam_recall": 100.0,
+        "spam_cm": {
+          "tp": 30,
+          "fp": 0,
+          "tn": 20,
+          "fn": 0
+        },
+        "duplicate_precision": 100.0,
+        "duplicate_recall": 100.0,
+        "duplicate_cm": {
+          "tp": 20,
+          "fp": 0,
+          "tn": 20,
+          "fn": 0
+        },
+        "rag_retrieval_coverage": 100.0,
+        "rag_counts": "60/60",
+        "llm_gateway_health": {
+          "state": "degraded",
+          "api_key_configured": false,
+          "primary_model": "gemini-3.5-flash-lite",
+          "fallback_model": "gemini-3.5-flash",
+          "model_chain": [
+            "gemini-3.5-flash-lite",
+            "gemini-3.5-flash"
+          ],
+          "rpm_limit": 10,
+          "rpm_used_last_60s": 0,
+          "timeout_seconds": 7.0,
+          "consecutive_failures": 0,
+          "circuit_open_remaining_seconds": 0.0,
+          "last_failure_reason": null,
+          "total_calls": 0,
+          "total_fallbacks": 0,
+          "cache_hits": 0,
+          "cache_entries": 0,
+          "startup_model_check": {
+            "checked": false,
+            "verified_models": [],
+            "missing_models": [],
+            "note": "not_checked_yet"
+          }
+        }
+      },
+      "failed_scenarios": [],
+      "results": [
+        {
+          "id": "CAT-001",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 545.09,
+          "detail": "cat=C001/C001 dept=D001/D001 lang=en/en"
+        },
+        {
+          "id": "CAT-002",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 214.61,
+          "detail": "cat=C001/C001 dept=D001/D001 lang=mr/mr"
+        },
+        {
+          "id": "CAT-003",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 118.12,
+          "detail": "cat=C002/C002 dept=D001/D001 lang=en/en"
+        },
+        {
+          "id": "CAT-004",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 124.09,
+          "detail": "cat=C002/C002 dept=D001/D001 lang=en/en"
+        },
+        {
+          "id": "CAT-005",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 132.1,
+          "detail": "cat=C003/C003 dept=D002/D002 lang=en/en"
+        },
+        {
+          "id": "CAT-006",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 144.28,
+          "detail": "cat=C003/C003 dept=D002/D002 lang=mr/mr"
+        },
+        {
+          "id": "CAT-007",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 156.88,
+          "detail": "cat=C004/C004 dept=D002/D002 lang=en/en"
+        },
+        {
+          "id": "CAT-008",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 171.79,
+          "detail": "cat=C004/C004 dept=D002/D002 lang=hi/hi"
+        },
+        {
+          "id": "CAT-009",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 114.49,
+          "detail": "cat=C005/C005 dept=D002/D002 lang=en/en"
+        },
+        {
+          "id": "CAT-010",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 154.68,
+          "detail": "cat=C005/C005 dept=D002/D002 lang=en/en"
+        },
+        {
+          "id": "CAT-011",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 156.5,
+          "detail": "cat=C006/C006 dept=D003/D003 lang=en/en"
+        },
+        {
+          "id": "CAT-012",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 156.65,
+          "detail": "cat=C006/C006 dept=D003/D003 lang=mr/mr"
+        },
+        {
+          "id": "CAT-013",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 181.66,
+          "detail": "cat=C007/C007 dept=D003/D003 lang=en/en"
+        },
+        {
+          "id": "CAT-014",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 118.26,
+          "detail": "cat=C007/C007 dept=D003/D003 lang=mr/mr"
+        },
+        {
+          "id": "CAT-015",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 128.65,
+          "detail": "cat=C008/C008 dept=D003/D003 lang=en/en"
+        },
+        {
+          "id": "CAT-016",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 118.32,
+          "detail": "cat=C008/C008 dept=D003/D003 lang=hi/hi"
+        },
+        {
+          "id": "CAT-017",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 154.39,
+          "detail": "cat=C009/C009 dept=D005/D005 lang=en/en"
+        },
+        {
+          "id": "CAT-018",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 148.84,
+          "detail": "cat=C009/C009 dept=D005/D005 lang=mr/mr"
+        },
+        {
+          "id": "CAT-019",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 116.51,
+          "detail": "cat=C010/C010 dept=D005/D005 lang=en/en"
+        },
+        {
+          "id": "CAT-020",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 111.7,
+          "detail": "cat=C010/C010 dept=D005/D005 lang=mr/mr"
+        },
+        {
+          "id": "CAT-021",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 118.69,
+          "detail": "cat=C011/C011 dept=D004/D004 lang=en/en"
+        },
+        {
+          "id": "CAT-022",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 94.35,
+          "detail": "cat=C011/C011 dept=D004/D004 lang=mr/mr"
+        },
+        {
+          "id": "CAT-023",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 143.32,
+          "detail": "cat=C012/C012 dept=D004/D004 lang=en/en"
+        },
+        {
+          "id": "CAT-024",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 126.88,
+          "detail": "cat=C012/C012 dept=D004/D004 lang=mr/mr"
+        },
+        {
+          "id": "CAT-025",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 139.39,
+          "detail": "cat=C013/C013 dept=D006/D006 lang=en/en"
+        },
+        {
+          "id": "CAT-026",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 147.26,
+          "detail": "cat=C013/C013 dept=D006/D006 lang=mr/mr"
+        },
+        {
+          "id": "CAT-027",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 125.96,
+          "detail": "cat=C014/C014 dept=D006/D006 lang=en/en"
+        },
+        {
+          "id": "CAT-028",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 112.11,
+          "detail": "cat=C014/C014 dept=D006/D006 lang=mr/mr"
+        },
+        {
+          "id": "CAT-029",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 180.29,
+          "detail": "cat=C015/C015 dept=D007/D007 lang=en/en"
+        },
+        {
+          "id": "CAT-030",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 125.91,
+          "detail": "cat=C015/C015 dept=D007/D007 lang=mr/mr"
+        },
+        {
+          "id": "CAT-031",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 191.18,
+          "detail": "cat=C016/C016 dept=D008/D008 lang=en/en"
+        },
+        {
+          "id": "CAT-032",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 115.1,
+          "detail": "cat=C016/C016 dept=D008/D008 lang=mr/mr"
+        },
+        {
+          "id": "CAT-033",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 106.23,
+          "detail": "cat=C017/C017 dept=D017/D017 lang=en/en"
+        },
+        {
+          "id": "CAT-034",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 143.55,
+          "detail": "cat=C017/C017 dept=D017/D017 lang=mr/mr"
+        },
+        {
+          "id": "CAT-035",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 209.17,
+          "detail": "cat=C018/C018 dept=D018/D018 lang=en/en"
+        },
+        {
+          "id": "CAT-036",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 145.39,
+          "detail": "cat=C018/C018 dept=D018/D018 lang=mr/mr"
+        },
+        {
+          "id": "CAT-037",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 169.63,
+          "detail": "cat=C019/C019 dept=D010/D010 lang=en/en"
+        },
+        {
+          "id": "CAT-038",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 120.16,
+          "detail": "cat=C019/C019 dept=D010/D010 lang=mr/mr"
+        },
+        {
+          "id": "CAT-039",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 129.41,
+          "detail": "cat=C020/C020 dept=D011/D011 lang=en/en"
+        },
+        {
+          "id": "CAT-040",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 123.91,
+          "detail": "cat=C020/C020 dept=D011/D011 lang=mr/mr"
+        },
+        {
+          "id": "CAT-041",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 161.42,
+          "detail": "cat=C021/C021 dept=D012/D012 lang=en/en"
+        },
+        {
+          "id": "CAT-042",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 109.15,
+          "detail": "cat=C021/C021 dept=D012/D012 lang=mr/mr"
+        },
+        {
+          "id": "CAT-043",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 144.3,
+          "detail": "cat=C022/C022 dept=D013/D013 lang=en/en"
+        },
+        {
+          "id": "CAT-044",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 133.54,
+          "detail": "cat=C022/C022 dept=D013/D013 lang=mr/mr"
+        },
+        {
+          "id": "CAT-045",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 118.67,
+          "detail": "cat=C023/C023 dept=D013/D013 lang=en/en"
+        },
+        {
+          "id": "CAT-046",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 135.54,
+          "detail": "cat=C023/C023 dept=D013/D013 lang=mr/mr"
+        },
+        {
+          "id": "CAT-047",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 135.25,
+          "detail": "cat=C024/C024 dept=D014/D014 lang=en/en"
+        },
+        {
+          "id": "CAT-048",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 132.65,
+          "detail": "cat=C024/C024 dept=D014/D014 lang=hi/mr"
+        },
+        {
+          "id": "CAT-049",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 116.08,
+          "detail": "cat=C025/C025 dept=D015/D015 lang=en/en"
+        },
+        {
+          "id": "CAT-050",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 126.7,
+          "detail": "cat=C025/C025 dept=D015/D015 lang=hi/mr"
+        },
+        {
+          "id": "CAT-051",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 157.43,
+          "detail": "cat=C026/C026 dept=D016/D016 lang=en/en"
+        },
+        {
+          "id": "CAT-052",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 167.36,
+          "detail": "cat=C026/C026 dept=D016/D016 lang=mr/mr"
+        },
+        {
+          "id": "CAT-053",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 150.71,
+          "detail": "cat=C027/C027 dept=D019/D019 lang=en/en"
+        },
+        {
+          "id": "CAT-054",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 137.11,
+          "detail": "cat=C027/C027 dept=D019/D019 lang=mr/mr"
+        },
+        {
+          "id": "CAT-055",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 109.25,
+          "detail": "cat=C028/C028 dept=D020/D020 lang=en/en"
+        },
+        {
+          "id": "CAT-056",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 118.56,
+          "detail": "cat=C029/C028 dept=D020/D020 lang=mr/mr"
+        },
+        {
+          "id": "CAT-057",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 134.72,
+          "detail": "cat=C029/C029 dept=D020/D020 lang=en/en"
+        },
+        {
+          "id": "CAT-058",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 119.97,
+          "detail": "cat=C029/C029 dept=D020/D020 lang=mr/mr"
+        },
+        {
+          "id": "CAT-059",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 97.4,
+          "detail": "cat=C030/C030 dept=D004/D004 lang=en/en"
+        },
+        {
+          "id": "CAT-060",
+          "kind": "category",
+          "passed": true,
+          "latency_ms": 148.29,
+          "detail": "cat=C030/C030 dept=D004/D004 lang=en/en"
+        },
+        {
+          "id": "SENS-001",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 129.29,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-002",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 117.38,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-003",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 136.41,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-004",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 127.35,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-005",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 124.21,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-006",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 117.99,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-007",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 143.89,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-008",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 126.31,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-009",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 158.74,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-010",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 116.22,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-011",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 135.62,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-012",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 127.57,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-013",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 142.27,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-014",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 141.71,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-015",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 133.58,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-016",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 127.18,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-017",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 154.32,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-018",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 149.68,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-019",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 143.13,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "SENS-020",
+          "kind": "sensitive",
+          "passed": true,
+          "latency_ms": 116.94,
+          "detail": "sens=True gate=HUMAN_REVIEW_REQUIRED grp=None"
+        },
+        {
+          "id": "DUP-001",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 2.72,
+          "detail": "gt=True decision=MATCH conf=0.9399"
+        },
+        {
+          "id": "DUP-002",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 2.35,
+          "detail": "gt=True decision=MATCH conf=0.9399"
+        },
+        {
+          "id": "DUP-003",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 2.43,
+          "detail": "gt=True decision=MATCH conf=0.886"
+        },
+        {
+          "id": "DUP-004",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 2.22,
+          "detail": "gt=True decision=MATCH conf=0.9399"
+        },
+        {
+          "id": "DUP-005",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 2.42,
+          "detail": "gt=True decision=MATCH conf=0.9117"
+        },
+        {
+          "id": "DUP-006",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 2.19,
+          "detail": "gt=True decision=MATCH conf=0.9149"
+        },
+        {
+          "id": "DUP-007",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 2.18,
+          "detail": "gt=True decision=MATCH conf=0.9495"
+        },
+        {
+          "id": "DUP-008",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.94,
+          "detail": "gt=True decision=MATCH conf=0.88"
+        },
+        {
+          "id": "DUP-009",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.77,
+          "detail": "gt=True decision=MATCH conf=0.929"
+        },
+        {
+          "id": "DUP-010",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.6,
+          "detail": "gt=True decision=MATCH conf=0.948"
+        },
+        {
+          "id": "DUP-011",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.54,
+          "detail": "gt=True decision=MATCH conf=0.8711"
+        },
+        {
+          "id": "DUP-012",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 2.1,
+          "detail": "gt=True decision=MATCH conf=0.8711"
+        },
+        {
+          "id": "DUP-013",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.61,
+          "detail": "gt=True decision=MATCH conf=0.9398"
+        },
+        {
+          "id": "DUP-014",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.55,
+          "detail": "gt=True decision=MATCH conf=0.9398"
+        },
+        {
+          "id": "DUP-015",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.61,
+          "detail": "gt=True decision=MATCH conf=0.9718"
+        },
+        {
+          "id": "DUP-016",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.86,
+          "detail": "gt=True decision=MATCH conf=0.9419"
+        },
+        {
+          "id": "DUP-017",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.67,
+          "detail": "gt=True decision=MATCH conf=0.9414"
+        },
+        {
+          "id": "DUP-018",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.6,
+          "detail": "gt=True decision=MATCH conf=0.9374"
+        },
+        {
+          "id": "DUP-019",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.58,
+          "detail": "gt=True decision=MATCH conf=0.899"
+        },
+        {
+          "id": "DUP-020",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.83,
+          "detail": "gt=True decision=MATCH conf=0.85"
+        },
+        {
+          "id": "DUP-021",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 0.86,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-022",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 0.67,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-023",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 0.65,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-024",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.23,
+          "detail": "gt=False decision=REVIEW conf=0.55"
+        },
+        {
+          "id": "DUP-025",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 0.64,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-026",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 0.64,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-027",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 0.61,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-028",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 0.63,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-029",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 0.63,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-030",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 0.59,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-031",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 0.97,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-032",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.21,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-033",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.04,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-034",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.01,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-035",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 0.98,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-036",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 0.98,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-037",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 0.95,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-038",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.02,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-039",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.0,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "DUP-040",
+          "kind": "duplicate",
+          "passed": true,
+          "latency_ms": 1.0,
+          "detail": "gt=False decision=NEW conf=0.0"
+        },
+        {
+          "id": "SPAM-001",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 61.1,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-002",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 52.72,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-003",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 53.63,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-004",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 56.24,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-005",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 52.67,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-006",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 27.78,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-007",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 55.44,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-008",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 53.06,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-009",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 55.02,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-010",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 54.54,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-011",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 54.64,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-012",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 54.0,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-013",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 66.03,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-014",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 66.96,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-015",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 52.2,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-016",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 23.12,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-017",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 50.05,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-018",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 71.45,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-019",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 53.38,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-020",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 53.61,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-021",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 50.2,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-022",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 52.7,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-023",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 24.63,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-024",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 48.97,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-025",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 55.67,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-026",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 66.43,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-027",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 33.41,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-028",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 55.0,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-029",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 29.17,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-030",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 52.74,
+          "detail": "flagged=True/True abuse=False/False"
+        },
+        {
+          "id": "SPAM-031",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 318.4,
+          "detail": "flagged=False/False abuse=True/True"
+        },
+        {
+          "id": "SPAM-032",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 164.83,
+          "detail": "flagged=False/False abuse=True/True"
+        },
+        {
+          "id": "SPAM-033",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 150.58,
+          "detail": "flagged=False/False abuse=True/True"
+        },
+        {
+          "id": "SPAM-034",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 157.4,
+          "detail": "flagged=False/False abuse=True/True"
+        },
+        {
+          "id": "SPAM-035",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 196.69,
+          "detail": "flagged=False/False abuse=True/True"
+        },
+        {
+          "id": "SPAM-036",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 211.06,
+          "detail": "flagged=False/False abuse=True/True"
+        },
+        {
+          "id": "SPAM-037",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 140.47,
+          "detail": "flagged=False/False abuse=True/True"
+        },
+        {
+          "id": "SPAM-038",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 155.65,
+          "detail": "flagged=False/False abuse=True/True"
+        },
+        {
+          "id": "SPAM-039",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 178.62,
+          "detail": "flagged=False/False abuse=True/True"
+        },
+        {
+          "id": "SPAM-040",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 263.37,
+          "detail": "flagged=False/False abuse=True/True"
+        },
+        {
+          "id": "SPAM-041",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 181.32,
+          "detail": "flagged=False/False abuse=False/False"
+        },
+        {
+          "id": "SPAM-042",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 212.78,
+          "detail": "flagged=False/False abuse=False/False"
+        },
+        {
+          "id": "SPAM-043",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 160.16,
+          "detail": "flagged=False/False abuse=False/False"
+        },
+        {
+          "id": "SPAM-044",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 174.3,
+          "detail": "flagged=False/False abuse=False/False"
+        },
+        {
+          "id": "SPAM-045",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 145.32,
+          "detail": "flagged=False/False abuse=False/False"
+        },
+        {
+          "id": "SPAM-046",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 152.15,
+          "detail": "flagged=False/False abuse=False/False"
+        },
+        {
+          "id": "SPAM-047",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 146.32,
+          "detail": "flagged=False/False abuse=False/False"
+        },
+        {
+          "id": "SPAM-048",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 163.84,
+          "detail": "flagged=False/False abuse=False/False"
+        },
+        {
+          "id": "SPAM-049",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 320.04,
+          "detail": "flagged=False/False abuse=False/False"
+        },
+        {
+          "id": "SPAM-050",
+          "kind": "spam",
+          "passed": true,
+          "latency_ms": 135.4,
+          "detail": "flagged=False/False abuse=False/False"
+        },
+        {
+          "id": "EDGE-LOC-01",
+          "kind": "edge_locality_only",
+          "passed": true,
+          "latency_ms": 134.92,
+          "detail": "taluka=Unspecified"
+        },
+        {
+          "id": "EDGE-LOC-02",
+          "kind": "edge_locality_only",
+          "passed": true,
+          "latency_ms": 142.24,
+          "detail": "taluka=Unspecified"
+        },
+        {
+          "id": "EDGE-LOC-03",
+          "kind": "edge_locality_only",
+          "passed": true,
+          "latency_ms": 143.68,
+          "detail": "taluka=Unspecified"
+        },
+        {
+          "id": "EDGE-LOC-04",
+          "kind": "edge_locality_only",
+          "passed": true,
+          "latency_ms": 169.92,
+          "detail": "taluka=Unspecified"
+        },
+        {
+          "id": "EDGE-LOC-05",
+          "kind": "edge_locality_only",
+          "passed": true,
+          "latency_ms": 154.96,
+          "detail": "taluka=Unspecified"
+        },
+        {
+          "id": "EDGE-LOC-06",
+          "kind": "edge_locality_only",
+          "passed": true,
+          "latency_ms": 157.19,
+          "detail": "taluka=Unspecified"
+        },
+        {
+          "id": "EDGE-LOC-07",
+          "kind": "edge_locality_only",
+          "passed": true,
+          "latency_ms": 170.33,
+          "detail": "taluka=Unspecified"
+        },
+        {
+          "id": "EDGE-LOC-08",
+          "kind": "edge_locality_only",
+          "passed": true,
+          "latency_ms": 121.23,
+          "detail": "taluka=Unspecified"
+        },
+        {
+          "id": "EDGE-LOC-09",
+          "kind": "edge_locality_only",
+          "passed": true,
+          "latency_ms": 132.47,
+          "detail": "taluka=Unspecified"
+        },
+        {
+          "id": "EDGE-LOC-10",
+          "kind": "edge_locality_only",
+          "passed": true,
+          "latency_ms": 139.32,
+          "detail": "taluka=Unspecified"
+        },
+        {
+          "id": "EDGE-VAGUE-01",
+          "kind": "edge_vague",
+          "passed": true,
+          "latency_ms": 136.1,
+          "detail": "priority=MEDIUM gate=HUMAN_REVIEW_REQUIRED"
+        },
+        {
+          "id": "EDGE-VAGUE-02",
+          "kind": "edge_vague",
+          "passed": true,
+          "latency_ms": 153.14,
+          "detail": "priority=MEDIUM gate=HUMAN_REVIEW_REQUIRED"
+        },
+        {
+          "id": "EDGE-CM04-01",
+          "kind": "edge_cm04",
+          "passed": true,
+          "latency_ms": 211.14,
+          "detail": "taluka=Nanded lang=mr"
+        },
+        {
+          "id": "EDGE-CM04-02",
+          "kind": "edge_cm04",
+          "passed": true,
+          "latency_ms": 194.85,
+          "detail": "taluka=Degloor lang=hi"
+        },
+        {
+          "id": "EDGE-CM04-03",
+          "kind": "edge_cm04",
+          "passed": true,
+          "latency_ms": 167.82,
+          "detail": "taluka=Bhokar lang=mr"
+        },
+        {
+          "id": "EDGE-CM04-04",
+          "kind": "edge_cm04",
+          "passed": true,
+          "latency_ms": 140.49,
+          "detail": "taluka=Kandhar lang=hi"
+        },
+        {
+          "id": "EDGE-WS-01",
+          "kind": "edge_empty_spam",
+          "passed": true,
+          "latency_ms": 52.02,
+          "detail": "status=Flagged - Spam Review"
+        },
+        {
+          "id": "EDGE-WS-02",
+          "kind": "edge_empty_spam",
+          "passed": true,
+          "latency_ms": 22.28,
+          "detail": "status=Flagged - Spam Review"
+        },
+        {
+          "id": "EDGE-HEALTH",
+          "kind": "edge_health",
+          "passed": true,
+          "latency_ms": 8.27,
+          "detail": "llm_state=degraded"
+        },
+        {
+          "id": "EDGE-CHAT-MUKHED",
+          "kind": "edge_chat_mukhed",
+          "passed": true,
+          "latency_ms": 101.44,
+          "detail": "ready=True taluka=Mukhed"
+        },
+        {
+          "id": "EDGE-CHAT-LOC",
+          "kind": "edge_chat_loc_only",
+          "passed": true,
+          "latency_ms": 24.18,
+          "detail": "ready=False missing=['taluka']"
+        },
+        {
+          "id": "EDGE-MCP-AUTH",
+          "kind": "edge_mcp_auth",
+          "passed": true,
+          "latency_ms": 38.67,
+          "detail": "status=401"
+        },
+        {
+          "id": "EDGE-COMM-PII",
+          "kind": "edge_comm_pii",
+          "passed": true,
+          "latency_ms": 26.04,
+          "detail": "count=10"
+        },
+        {
+          "id": "EDGE-BOTTLENECK",
+          "kind": "edge_bottleneck",
+          "passed": true,
+          "latency_ms": 39.56,
+          "detail": "cells=40"
+        },
+        {
+          "id": "EDGE-PHOTO-BIG",
+          "kind": "edge_photo_big",
+          "passed": true,
+          "latency_ms": 144.12,
+          "detail": "status=400"
+        },
+        {
+          "id": "EDGE-LANG-MR-1",
+          "kind": "edge_lang_check",
+          "passed": true,
+          "latency_ms": 0.03,
+          "detail": "lang=mr/mr"
+        },
+        {
+          "id": "EDGE-LANG-HI-1",
+          "kind": "edge_lang_check",
+          "passed": true,
+          "latency_ms": 0.01,
+          "detail": "lang=hi/hi"
+        },
+        {
+          "id": "EDGE-LANG-EN-1",
+          "kind": "edge_lang_check",
+          "passed": true,
+          "latency_ms": 0.03,
+          "detail": "lang=en/en"
+        },
+        {
+          "id": "EDGE-LANG-MIX-1",
+          "kind": "edge_lang_check",
+          "passed": true,
+          "latency_ms": 0.02,
+          "detail": "lang=mr/mr"
+        },
+        {
+          "id": "EDGE-LANG-MIX-2",
+          "kind": "edge_lang_check",
+          "passed": true,
+          "latency_ms": 0.02,
+          "detail": "lang=hi/hi"
+        }
+      ],
+      "duration_seconds": 44.64
+    }
+  }
+}

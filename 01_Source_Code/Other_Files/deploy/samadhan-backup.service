@@ -1,0 +1,15 @@
+[Unit]
+Description=SamadhanAI Daily Backup (SQLite, ChromaDB, Uploads) to S3
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=samadhan
+Group=samadhan
+WorkingDirectory=/opt/samadhan/app/backend
+Environment=APP_DIR=/opt/samadhan/app
+EnvironmentFile=/opt/samadhan/app/backend/.env
+ExecStart=/opt/samadhan/app/deploy/backup_to_s3.sh
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=samadhan-backup
