@@ -3,7 +3,7 @@
 > **Submitted by Team Hari-Connect** for **HackFusion 4.0** — Complete Source Code, Documentation, All 7 Extensions (**E1–E7**), Test Cases & Sample Data.
 
 ## Live Demo Links
-* **Web App (AWS Amplify):** `https://hackfusion.amplify.app` *(update here if using a new Amplify URL)*
+* **Web App (AWS Amplify):** https://hackfusion-96d1ki.amplify.app/
 * **Backend API (CloudFront HTTPS):** `https://d201o0ezhy35c2.cloudfront.net`
 * **SMS Gateway Endpoint:** `POST https://d201o0ezhy35c2.cloudfront.net/api/webhooks/inbound-sms`
 
